@@ -1,0 +1,8 @@
+services:
+  pingu-protocol:
+    build:
+      context: .
+    image: pingu-protocol:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"

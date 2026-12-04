@@ -17,6 +17,18 @@ Create the deployable static build with `npm run build`. To check the production
 
 To play the included production build without using a terminal, double-click `PLAY.command`. It serves `dist/` on your Mac and opens the game in your browser. Close the Terminal window to stop the local server.
 
+## Run with Docker
+
+Install Docker Desktop, then run:
+
+```sh
+docker compose up --build -d
+```
+
+Open [http://localhost:8080](http://localhost:8080). The container builds the React app, serves the optimized static site from an unprivileged Nginx image, and binds to localhost by default. Stop it with `docker compose down`.
+
+To expose it through a server, terminate TLS at a reverse proxy and proxy to the container's port 8080. The included Compose file intentionally keeps the port on loopback for local use.
+
 ## Controls
 
 - Left/right arrows or A/D: move Pingu
