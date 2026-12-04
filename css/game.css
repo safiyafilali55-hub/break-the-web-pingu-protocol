@@ -1,0 +1,2 @@
+.laser-shot{position:absolute;z-index:4;width:3px;height:18px;background:#ff73cb;box-shadow:0 0 12px #ff4eae;pointer-events:none}
+.boss-health{position:absolute;left:23px;right:23px;bottom:7px;height:4px;background:#230c26;border:1px solid #ff68bc66}.boss-health i{display:block;width:100%;height:100%;background:#ff61b8;box-shadow:0 0 7px #ff61b8;transition:width .2s}
